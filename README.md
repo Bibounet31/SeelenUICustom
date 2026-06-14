@@ -1,3 +1,6 @@
+15/06/26: edit: repo discontinued, i'm no longer using seelenUI, sowwy qwq
+
+
 # SeelenUICustom V1
 🎮 My personal config for Seelen UI! 
 
